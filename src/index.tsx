@@ -393,7 +393,6 @@ export function FiscalistoDialog({
 		</button>
 	);
 	return (
-		// biome-ignore lint/a11y/useKeyWithClickEvents: Esc closes it (listened on the document); a click outside is the pointer's shortcut.
 		<div
 			role="dialog"
 			aria-modal="true"
