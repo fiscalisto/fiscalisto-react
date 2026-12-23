@@ -1,6 +1,6 @@
 # @fiscalisto/react
 
-Muestre en su aplicación de React la autofactura de Fiscalisto y la liga de datos fiscales de un
+Muestre en su aplicación de React la autofactura de Fiscalisto y el enlace de datos fiscales de un
 cliente, sin que su comprador salga de su página.
 
 ```bash

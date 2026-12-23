@@ -81,9 +81,9 @@ export function embedUrl(
 ): URL {
 	const u = new URL(url);
 	if (u.protocol !== "https:" && u.hostname !== "localhost")
-		throw new Error("Fiscalisto: la liga debe ser https.");
+		throw new Error("Fiscalisto: el enlace debe ser https.");
 	if (!/^\/(autofactura|datos)\//.test(u.pathname))
-		throw new Error("Fiscalisto: solo se muestran ligas de autofactura o de datos fiscales.");
+		throw new Error("Fiscalisto: solo se muestran enlaces de autofactura o de datos fiscales.");
 	u.searchParams.set("embed", "1");
 	const a = options.appearance ?? {};
 	if (a.theme === "light" || a.theme === "dark") u.searchParams.set("theme", a.theme);
