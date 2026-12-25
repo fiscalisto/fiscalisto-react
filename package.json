@@ -1,6 +1,6 @@
 {
 	"name": "@fiscalisto/react",
-	"version": "0.1.262",
+	"version": "0.1.265",
 	"description": "Componentes de React para mostrar en su página la autofactura de Fiscalisto y el enlace de datos fiscales de un cliente.",
 	"keywords": [
 		"autofactura",
